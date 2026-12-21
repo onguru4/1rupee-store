@@ -1,0 +1,4 @@
+import{t as e}from"./gsap.BC-tJYOx.js";var t=document.querySelector(`[data-builder]`);if(t){let n=[...t.querySelectorAll(`.opt input`)],r=t.querySelector(`.chosen`),i=t.querySelector(`.count`),a=t.querySelector(`#enquiry textarea[name="message"]`),o=matchMedia(`(prefers-reduced-motion: reduce)`).matches,s=`Interested in: `,c=t=>{let c=n.filter(e=>e.checked).map(e=>e.value);if(i.textContent=`${c.length} selected`,r.innerHTML=c.length?c.map(e=>`<li>${e}</li>`).join(``):`<li class="empty">Nothing yet. Tick what you need.</li>`,t?.checked&&!o){let n=[...r.children].find(e=>e.textContent===t.value);n&&e.from(n,{x:-10,opacity:0,duration:.35,ease:`power3.out`}),e.fromTo(i,{scale:1.15},{scale:1,duration:.35,ease:`back.out(3)`})}if(a){let e=a.value.split(`
+`).filter(e=>!e.startsWith(s)).join(`
+`).replace(/^\n+/,``);a.value=(c.length?s+c.join(`, `)+(e?`
+`:``):``)+e}};n.forEach(e=>e.addEventListener(`change`,()=>c(e)))}
