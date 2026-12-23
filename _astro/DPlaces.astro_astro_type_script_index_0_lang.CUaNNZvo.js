@@ -1,1 +1,0 @@
-import{t as e}from"./delta-scroll.B4i8yPas.js";var t=document.querySelector(`[data-track="up"]`),n=document.querySelector(`[data-track="down"]`);t&&e(t,82,-1),n&&e(n,66,1);
